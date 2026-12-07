@@ -1,0 +1,1 @@
+I moved the cache-warming cron to 02:00 to help; it warmed 41,000 stale prices into checkout, and Finance now quietly reports the loss as a loyalty program.
